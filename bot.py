@@ -27,7 +27,7 @@ EVENTS = {
     "winter": (12, 1),
     "christmas": (12, 25),
     "xmas": (12, 25),
-    "hyper's bday": (6, 5),   # <-- Change to Hyper's real month & day!
+    "hyper's bday": (6, 5),
     "hypers bday": (6, 5),
     "hyper's birthday": (6, 5),
     "something happens": (12, 30)
