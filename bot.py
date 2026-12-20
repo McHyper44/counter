@@ -27,9 +27,10 @@ EVENTS = {
     "winter": (12, 1),
     "christmas": (12, 25),
     "xmas": (12, 25),
-    "hyper's bday": (5, 15),   # <-- Change to Hyper's real month & day!
-    "hypers bday": (5, 15),
-    "hyper's birthday": (5, 15),
+    "hyper's bday": (6, 5),   # <-- Change to Hyper's real month & day!
+    "hypers bday": (6, 5),
+    "hyper's birthday": (6, 5),
+    "something happens": (12, 30)
 }
 
 def get_easter_date(year: int) -> datetime:
